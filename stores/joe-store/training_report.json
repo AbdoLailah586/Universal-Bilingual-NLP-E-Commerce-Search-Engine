@@ -1,0 +1,190 @@
+{
+  "store_id": "joe-store",
+  "trained_at": "2026-12-11T18:36:40.559569+00:00",
+  "layer1_bilingual_report": {
+    "before_audit": {
+      "total_products": 2957,
+      "already_dual_language": 2957,
+      "arabic_only": 0,
+      "english_only": 0,
+      "missing_both": 0,
+      "en_has_arabic_noise": 303,
+      "ar_has_latin_tokens": 2653,
+      "missing_brand": 1745,
+      "catalog_typos_detected": 19
+    },
+    "after_audit": {
+      "total_products": 2957,
+      "already_dual_language": 2957,
+      "arabic_only": 0,
+      "english_only": 0,
+      "missing_both": 0,
+      "en_has_arabic_noise": 0,
+      "ar_has_latin_tokens": 2653,
+      "missing_brand": 1620,
+      "catalog_typos_detected": 0
+    },
+    "dual_language_coverage_pct": 100.0,
+    "learned_store_alignments": 175,
+    "learned_alignment_samples": {
+      "ساعه هاينو تيكو اندرويد": "haino teko fg",
+      "سماعه راس": "headphones p",
+      "سماعه راس انكر ساوندكور": "anker soundcore q",
+      "سماعه": "cmf by nothing buds",
+      "سماعه انكر ساوندكور": "anker soundcore r",
+      "باور بانك اورايمو": "power bank oraimo",
+      "باور بانك انكر زولو": "anker zolo power bank",
+      "شاحن هنتر": "hunter",
+      "جراب سيليكون مطفي دخاني": "translucent smoke silicone case",
+      "جراب سيليكون ناعم بحمايه": "soft touch silicone case",
+      "جراب شفاف ضد الصدمات": "anti",
+      "جراب كرتوني بحزام يد": "nice day cute bear",
+      "جراب منسوج كاروهات فاخر": "tartan plaid woven luxury",
+      "جراب دب كرتوني مودرن": "cute bear tide protective",
+      "جراب منسوج ماج سيف": "woven magsafe magnetic case"
+    },
+    "inferred_brands_count": 125,
+    "repaired_catalog_typos": 20,
+    "transformation_samples": [
+      {
+        "id": "prod-pos-295",
+        "raw_ar": "واقي شاشة غزالة",
+        "raw_en": "Screen protector غزالة",
+        "enriched_ar": "واقي شاشة غزالة",
+        "enriched_en": "Screen protector Ghazala",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-506",
+        "raw_ar": "واقي شاشة privacy andriod",
+        "raw_en": "Screen protector privacy andriod",
+        "enriched_ar": "واقي شاشة privacy andriod",
+        "enriched_en": "Screen protector privacy android",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-130",
+        "raw_ar": "ملحق للألعاب صوابع بابجي",
+        "raw_en": "Gaming accessory صوابع بابجي",
+        "enriched_ar": "ملحق للألعاب صوابع بابجي",
+        "enriched_en": "Gaming accessory Pubg Finger Sleeves",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-1860",
+        "raw_ar": "واقي شاشة بدون حواف",
+        "raw_en": "Screen protector بدون حواف",
+        "enriched_ar": "واقي شاشة بدون حواف",
+        "enriched_en": "Screen protector Bdon Hoaf",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-1508",
+        "raw_ar": "ملحق للأجهزة دبوس",
+        "raw_en": "Device accessory دبوس",
+        "enriched_ar": "ملحق للأجهزة دبوس",
+        "enriched_en": "Device accessory Ejector Pin",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-815",
+        "raw_ar": "مشترك كهرباء مشترك mk",
+        "raw_en": "Power strip مشترك mk",
+        "enriched_ar": "مشترك كهرباء مشترك mk",
+        "enriched_en": "Power strip Power Strip mk",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-2070",
+        "raw_ar": "سوار ساعة قماش",
+        "raw_en": "Watch strap قماش",
+        "enriched_ar": "سوار ساعة قماش",
+        "enriched_en": "Watch strap Qmash",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-974",
+        "raw_ar": "ملحق للأجهزة دلاية",
+        "raw_en": "Device accessory دلاية",
+        "enriched_ar": "ملحق للأجهزة دلاية",
+        "enriched_en": "Device accessory Dlaih",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-1633",
+        "raw_ar": "سوار ساعة متنوع 22",
+        "raw_en": "Watch strap متنوع 22",
+        "enriched_ar": "سوار ساعة متنوع 22",
+        "enriched_en": "Watch strap Mtnoa 22",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-557",
+        "raw_ar": "جراب هاتف شفاف",
+        "raw_en": "Phone case شفاف",
+        "enriched_ar": "جراب هاتف شفاف",
+        "enriched_en": "Phone case Clear",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-2011",
+        "raw_ar": "مبرد هاتف مبرد B11",
+        "raw_en": "Phone cooler مبرد B11",
+        "enriched_ar": "مبرد هاتف مبرد B11",
+        "enriched_en": "Phone cooler Mbrd B11",
+        "brand": "غير محدد"
+      },
+      {
+        "id": "prod-pos-1861",
+        "raw_ar": "واقي شاشة S Ultra بدون حواف",
+        "raw_en": "Screen protector S Ultra بدون حواف",
+        "enriched_ar": "واقي شاشة S Ultra بدون حواف",
+        "enriched_en": "Screen protector S Ultra Bdon Hoaf",
+        "brand": "غير محدد"
+      }
+    ]
+  },
+  "corpus_heaps_stats": {
+    "total_documents": 2957,
+    "total_tokens_N": 790069,
+    "vocabulary_size_V": 14884,
+    "type_token_ratio": 0.0188,
+    "heaps_k": 108.775,
+    "heaps_beta": 0.3626
+  },
+  "catalog_metrics": {
+    "total_items": 2957,
+    "categories_count": 21,
+    "items_on_offer": 386,
+    "items_with_price_gt_0": 2546,
+    "in_stock_items": 1178,
+    "title_tfidf_features": 18933,
+    "char_ngram_features": 29714,
+    "dense_svd_dims": 128,
+    "cooc_vocab_size": 6000,
+    "spell_vocab_size": 9697
+  },
+  "classifier_cv_benchmark": {
+    "skipped": false,
+    "cv_folds": 2,
+    "samples": 2952,
+    "classes": 16,
+    "models": {
+      "MultinomialNB": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.3097,
+        "weighted_f1": 0.8815
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9932,
+        "macro_f1": 0.7173,
+        "weighted_f1": 0.9913
+      },
+      "LinearSVC": {
+        "accuracy": 0.9939,
+        "macro_f1": 0.7634,
+        "weighted_f1": 0.9924
+      }
+    }
+  }
+}

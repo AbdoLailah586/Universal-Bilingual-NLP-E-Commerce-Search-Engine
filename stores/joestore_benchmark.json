@@ -1,0 +1,1356 @@
+{
+  "store_id": "joe-store",
+  "training_report": {
+    "store_id": "joe-store",
+    "trained_at": "2026-12-11T18:35:20.411081+00:00",
+    "layer1_bilingual_report": {
+      "before_audit": {
+        "total_products": 2957,
+        "already_dual_language": 2957,
+        "arabic_only": 0,
+        "english_only": 0,
+        "missing_both": 0,
+        "en_has_arabic_noise": 303,
+        "ar_has_latin_tokens": 2653,
+        "missing_brand": 1745,
+        "catalog_typos_detected": 19
+      },
+      "after_audit": {
+        "total_products": 2957,
+        "already_dual_language": 2957,
+        "arabic_only": 0,
+        "english_only": 0,
+        "missing_both": 0,
+        "en_has_arabic_noise": 0,
+        "ar_has_latin_tokens": 2653,
+        "missing_brand": 1620,
+        "catalog_typos_detected": 0
+      },
+      "dual_language_coverage_pct": 100.0,
+      "learned_store_alignments": 175,
+      "learned_alignment_samples": {
+        "ساعه هاينو تيكو اندرويد": "haino teko fg",
+        "سماعه راس": "headphones p",
+        "سماعه راس انكر ساوندكور": "anker soundcore q",
+        "سماعه": "cmf by nothing buds",
+        "سماعه انكر ساوندكور": "anker soundcore r",
+        "باور بانك اورايمو": "power bank oraimo",
+        "باور بانك انكر زولو": "anker zolo power bank",
+        "شاحن هنتر": "hunter",
+        "جراب سيليكون مطفي دخاني": "translucent smoke silicone case",
+        "جراب سيليكون ناعم بحمايه": "soft touch silicone case",
+        "جراب شفاف ضد الصدمات": "anti",
+        "جراب كرتوني بحزام يد": "nice day cute bear",
+        "جراب منسوج كاروهات فاخر": "tartan plaid woven luxury",
+        "جراب دب كرتوني مودرن": "cute bear tide protective",
+        "جراب منسوج ماج سيف": "woven magsafe magnetic case"
+      },
+      "inferred_brands_count": 125,
+      "repaired_catalog_typos": 20,
+      "transformation_samples": [
+        {
+          "id": "prod-pos-295",
+          "raw_ar": "واقي شاشة غزالة",
+          "raw_en": "Screen protector غزالة",
+          "enriched_ar": "واقي شاشة غزالة",
+          "enriched_en": "Screen protector Ghazala",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-506",
+          "raw_ar": "واقي شاشة privacy andriod",
+          "raw_en": "Screen protector privacy andriod",
+          "enriched_ar": "واقي شاشة privacy andriod",
+          "enriched_en": "Screen protector privacy android",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-130",
+          "raw_ar": "ملحق للألعاب صوابع بابجي",
+          "raw_en": "Gaming accessory صوابع بابجي",
+          "enriched_ar": "ملحق للألعاب صوابع بابجي",
+          "enriched_en": "Gaming accessory Pubg Finger Sleeves",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-1860",
+          "raw_ar": "واقي شاشة بدون حواف",
+          "raw_en": "Screen protector بدون حواف",
+          "enriched_ar": "واقي شاشة بدون حواف",
+          "enriched_en": "Screen protector Bdon Hoaf",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-1508",
+          "raw_ar": "ملحق للأجهزة دبوس",
+          "raw_en": "Device accessory دبوس",
+          "enriched_ar": "ملحق للأجهزة دبوس",
+          "enriched_en": "Device accessory Ejector Pin",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-815",
+          "raw_ar": "مشترك كهرباء مشترك mk",
+          "raw_en": "Power strip مشترك mk",
+          "enriched_ar": "مشترك كهرباء مشترك mk",
+          "enriched_en": "Power strip Power Strip mk",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-2070",
+          "raw_ar": "سوار ساعة قماش",
+          "raw_en": "Watch strap قماش",
+          "enriched_ar": "سوار ساعة قماش",
+          "enriched_en": "Watch strap Qmash",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-974",
+          "raw_ar": "ملحق للأجهزة دلاية",
+          "raw_en": "Device accessory دلاية",
+          "enriched_ar": "ملحق للأجهزة دلاية",
+          "enriched_en": "Device accessory Dlaih",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-1633",
+          "raw_ar": "سوار ساعة متنوع 22",
+          "raw_en": "Watch strap متنوع 22",
+          "enriched_ar": "سوار ساعة متنوع 22",
+          "enriched_en": "Watch strap Mtnoa 22",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-557",
+          "raw_ar": "جراب هاتف شفاف",
+          "raw_en": "Phone case شفاف",
+          "enriched_ar": "جراب هاتف شفاف",
+          "enriched_en": "Phone case Clear",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-2011",
+          "raw_ar": "مبرد هاتف مبرد B11",
+          "raw_en": "Phone cooler مبرد B11",
+          "enriched_ar": "مبرد هاتف مبرد B11",
+          "enriched_en": "Phone cooler Mbrd B11",
+          "brand": "غير محدد"
+        },
+        {
+          "id": "prod-pos-1861",
+          "raw_ar": "واقي شاشة S Ultra بدون حواف",
+          "raw_en": "Screen protector S Ultra بدون حواف",
+          "enriched_ar": "واقي شاشة S Ultra بدون حواف",
+          "enriched_en": "Screen protector S Ultra Bdon Hoaf",
+          "brand": "غير محدد"
+        }
+      ]
+    },
+    "corpus_heaps_stats": {
+      "total_documents": 2957,
+      "total_tokens_N": 790069,
+      "vocabulary_size_V": 14884,
+      "type_token_ratio": 0.0188,
+      "heaps_k": 108.775,
+      "heaps_beta": 0.3626
+    },
+    "catalog_metrics": {
+      "total_items": 2957,
+      "categories_count": 21,
+      "items_on_offer": 386,
+      "items_with_price_gt_0": 2546,
+      "in_stock_items": 1178,
+      "title_tfidf_features": 18933,
+      "char_ngram_features": 29714,
+      "dense_svd_dims": 128,
+      "cooc_vocab_size": 6000,
+      "spell_vocab_size": 9697
+    },
+    "classifier_cv_benchmark": {
+      "skipped": false,
+      "cv_folds": 2,
+      "samples": 2952,
+      "classes": 16,
+      "models": {
+        "MultinomialNB": {
+          "accuracy": 0.9167,
+          "macro_f1": 0.3097,
+          "weighted_f1": 0.8815
+        },
+        "LogisticRegression": {
+          "accuracy": 0.9932,
+          "macro_f1": 0.7173,
+          "weighted_f1": 0.9913
+        },
+        "LinearSVC": {
+          "accuracy": 0.9939,
+          "macro_f1": 0.7634,
+          "weighted_f1": 0.9924
+        }
+      }
+    }
+  },
+  "avg_search_latency_ms": 63.63,
+  "regex_intent_eval": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "errors": []
+  },
+  "model_comparison": {
+    "1_exact_substring_baseline": {
+      "positive_queries": 15,
+      "negative_queries": 1,
+      "hit_rate_at_1": 0.0,
+      "hit_rate_at_5": 0.0667,
+      "precision_at_5": 0.0267,
+      "recall_at_5": 0.0267,
+      "mrr": 0.0333,
+      "strict_top1_intent_accuracy": 0.0,
+      "negative_rejection_rate": 1.0,
+      "missed_or_error_cases": [
+        {
+          "query": "عاوز سماعة بلوتوث",
+          "got": [],
+          "expected": [
+            "prod-fb-oraimo-spacebuds-otw630",
+            "prod-fb-joyroom-jr-t03s-plus",
+            "prod-oraimo-freepods-3c",
+            "prod-fb-disney-stitch-tws16",
+            "prod-fb-celebrat-w61-tws"
+          ]
+        },
+        {
+          "query": "سماعه اورايمو",
+          "got": [],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "orimo earbuds",
+          "got": [],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "اسكرينة غزالة",
+          "got": [],
+          "expected": [
+            "prod-pos-295"
+          ]
+        },
+        {
+          "query": "جراب android",
+          "got": [],
+          "expected": [
+            "prod-pos-1268",
+            "prod-pos-91",
+            "prod-pos-506"
+          ]
+        },
+        {
+          "query": "عاوز موبايل أبل آيفون 15",
+          "got": [],
+          "expected": [
+            "prod-pos-1056"
+          ]
+        },
+        {
+          "query": "ساعة ذكية أقل من 1000 جنيه",
+          "got": [],
+          "expected": [
+            "prod-pos-2025",
+            "prod-pos-207",
+            "prod-pos-1292",
+            "prod-pos-698",
+            "prod-pos-447"
+          ]
+        },
+        {
+          "query": "أرخص ساعة ذكية",
+          "got": [],
+          "expected": [
+            "prod-pos-2025",
+            "prod-pos-1292"
+          ]
+        },
+        {
+          "query": "شاحن سامسونج 25 واط",
+          "got": [],
+          "expected": [
+            "prod-fb-samsung-25w-original-kanawat"
+          ]
+        },
+        {
+          "query": "عروض كفرات",
+          "got": [],
+          "expected": [
+            "prod-case-santa-barbara-polo-leather",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control",
+            "prod-case-apple-silicone-desert-ip17promax"
+          ]
+        },
+        {
+          "query": "عروض",
+          "got": [],
+          "expected": [
+            "prod-telzeal-s11-ultra3-robot",
+            "prod-camera-lens-protector-ia-ois",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control"
+          ]
+        },
+        {
+          "query": "شاحن انكر",
+          "got": [],
+          "expected": [
+            "prod-fb-anker-25w-compact-charger",
+            "prod-fb-anker-zolo-20w-charger",
+            "prod-pos-1229",
+            "prod-fb-anker-zolo-30w-charger",
+            "prod-pos-1043"
+          ]
+        },
+        {
+          "query": "باور بانك joryom",
+          "got": [],
+          "expected": [
+            "prod-pos-791",
+            "prod-pos-721",
+            "prod-pos-694",
+            "prod-pos-1505",
+            "prod-pos-1696"
+          ]
+        },
+        {
+          "query": "طابعة حرارية بلوتوث",
+          "got": [],
+          "expected": [
+            "prod-fb-mini-thermal-printer"
+          ]
+        }
+      ]
+    },
+    "2_sparse_bow_cosine_lec7": {
+      "positive_queries": 15,
+      "negative_queries": 1,
+      "hit_rate_at_1": 0.2667,
+      "hit_rate_at_5": 0.3333,
+      "precision_at_5": 0.14,
+      "recall_at_5": 0.2267,
+      "mrr": 0.29,
+      "strict_top1_intent_accuracy": 0.5,
+      "negative_rejection_rate": 1.0,
+      "missed_or_error_cases": [
+        {
+          "query": "سماعه اورايمو",
+          "got": [
+            "prod-pos-436",
+            "prod-pos-317",
+            "prod-pos-316",
+            "prod-pos-373",
+            "prod-pos-340"
+          ],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "orimo earbuds",
+          "got": [
+            "prod-fb-earbuds-t11-enc",
+            "prod-fb-oraimo-openpods-opn",
+            "prod-fb-xg-300-anc-tws",
+            "prod-fb-labubu-wireless-earbuds-set",
+            "prod-fb-airpods-anc-orig-copy"
+          ],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "جراب android",
+          "got": [
+            "prod-pos-781",
+            "prod-pos-1561",
+            "prod-pos-1544",
+            "prod-pos-1683",
+            "prod-pos-1392"
+          ],
+          "expected": [
+            "prod-pos-1268",
+            "prod-pos-91",
+            "prod-pos-506"
+          ]
+        },
+        {
+          "query": "عاوز موبايل أبل آيفون 15",
+          "got": [
+            "prod-fb-haino-teko-15-ultra2",
+            "prod-fb-oraimo-traveler-15-flash-20k",
+            "prod-case-apple-iphone-17-pro-max-76",
+            "prod-case-joe-store-iphone-17-pro-max-337",
+            "prod-case-joe-store-iphone-17-pro-max-334"
+          ],
+          "expected": [
+            "prod-pos-1056"
+          ]
+        },
+        {
+          "query": "أرخص ساعة ذكية",
+          "got": [
+            "prod-nabi-kids-smartwatch-gps",
+            "prod-pos-1615",
+            "prod-pos-447",
+            "prod-pos-1964",
+            "prod-pos-1780"
+          ],
+          "expected": [
+            "prod-pos-2025",
+            "prod-pos-1292"
+          ]
+        },
+        {
+          "query": "شاحن سامسونج 25 واط",
+          "got": [
+            "prod-pos-149",
+            "prod-hunter-pd-25w",
+            "prod-pos-757",
+            "prod-pos-775",
+            "prod-pos-2064"
+          ],
+          "expected": [
+            "prod-fb-samsung-25w-original-kanawat"
+          ]
+        },
+        {
+          "query": "عروض كفرات",
+          "got": [
+            "prod-case-joe-store-iphone-16-71",
+            "prod-case-joe-store-iphone-16-79",
+            "prod-case-joe-store-iphone-16-78",
+            "prod-case-joe-store-iphone-14-200",
+            "prod-pos-2007"
+          ],
+          "expected": [
+            "prod-case-santa-barbara-polo-leather",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control",
+            "prod-case-apple-silicone-desert-ip17promax"
+          ]
+        },
+        {
+          "query": "عروض",
+          "got": [],
+          "expected": [
+            "prod-telzeal-s11-ultra3-robot",
+            "prod-camera-lens-protector-ia-ois",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control"
+          ]
+        },
+        {
+          "query": "شاحن انكر",
+          "got": [
+            "prod-pos-232",
+            "prod-pos-299",
+            "prod-pos-734",
+            "prod-fb-oraimo-powerdock-15w-wireless",
+            "prod-fb-xiaomi-67w-original-charger"
+          ],
+          "expected": [
+            "prod-fb-anker-25w-compact-charger",
+            "prod-fb-anker-zolo-20w-charger",
+            "prod-pos-1229",
+            "prod-fb-anker-zolo-30w-charger",
+            "prod-pos-1043"
+          ]
+        },
+        {
+          "query": "باور بانك joryom",
+          "got": [
+            "prod-pos-184",
+            "prod-pos-293",
+            "prod-pos-216",
+            "prod-lito-wireless-powerbank-10k",
+            "prod-pos-831"
+          ],
+          "expected": [
+            "prod-pos-791",
+            "prod-pos-721",
+            "prod-pos-694",
+            "prod-pos-1505",
+            "prod-pos-1696"
+          ]
+        }
+      ]
+    },
+    "3_tfidf_only_lec8": {
+      "positive_queries": 15,
+      "negative_queries": 1,
+      "hit_rate_at_1": 0.2,
+      "hit_rate_at_5": 0.3333,
+      "precision_at_5": 0.14,
+      "recall_at_5": 0.2267,
+      "mrr": 0.2467,
+      "strict_top1_intent_accuracy": 0.5,
+      "negative_rejection_rate": 1.0,
+      "missed_or_error_cases": [
+        {
+          "query": "سماعه اورايمو",
+          "got": [
+            "prod-pos-436",
+            "prod-pos-316",
+            "prod-pos-1171",
+            "prod-pos-340",
+            "prod-pos-373"
+          ],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "orimo earbuds",
+          "got": [
+            "prod-pos-1054",
+            "prod-pos-1217",
+            "prod-pos-444",
+            "prod-pos-1161",
+            "prod-pos-1055"
+          ],
+          "expected": [
+            "prod-oraimo-spacebuds-z",
+            "prod-fb-oraimo-spacebuds-otw630"
+          ]
+        },
+        {
+          "query": "جراب android",
+          "got": [
+            "prod-pos-1561",
+            "prod-pos-1683",
+            "prod-pos-1544",
+            "prod-pos-781",
+            "prod-pos-1392"
+          ],
+          "expected": [
+            "prod-pos-1268",
+            "prod-pos-91",
+            "prod-pos-506"
+          ]
+        },
+        {
+          "query": "عاوز موبايل أبل آيفون 15",
+          "got": [
+            "prod-case-apple-silicone-desert-ip17promax",
+            "prod-case-joe-store-iphone-17-pro-max-337",
+            "prod-case-apple-iphone-17-pro-max-255",
+            "prod-case-apple-iphone-17-pro-max-14",
+            "prod-case-joe-store-iphone-17-pro-max-334"
+          ],
+          "expected": [
+            "prod-pos-1056"
+          ]
+        },
+        {
+          "query": "أرخص ساعة ذكية",
+          "got": [
+            "prod-pos-441",
+            "prod-pos-447",
+            "prod-pos-207",
+            "prod-pos-551",
+            "prod-pos-1780"
+          ],
+          "expected": [
+            "prod-pos-2025",
+            "prod-pos-1292"
+          ]
+        },
+        {
+          "query": "شاحن سامسونج 25 واط",
+          "got": [
+            "prod-pos-757",
+            "prod-pos-775",
+            "prod-pos-149",
+            "prod-pos-1590",
+            "prod-pos-2064"
+          ],
+          "expected": [
+            "prod-fb-samsung-25w-original-kanawat"
+          ]
+        },
+        {
+          "query": "عروض كفرات",
+          "got": [
+            "prod-pos-963",
+            "prod-pos-504",
+            "prod-pos-836",
+            "prod-pos-557",
+            "prod-pos-1700"
+          ],
+          "expected": [
+            "prod-case-santa-barbara-polo-leather",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control",
+            "prod-case-apple-silicone-desert-ip17promax"
+          ]
+        },
+        {
+          "query": "عروض",
+          "got": [],
+          "expected": [
+            "prod-telzeal-s11-ultra3-robot",
+            "prod-camera-lens-protector-ia-ois",
+            "prod-case-3d-embossed-bows",
+            "prod-case-joe-store-iphone-17-pro-max-52",
+            "prod-case-iphone-magsafe-clear-camera-control"
+          ]
+        },
+        {
+          "query": "شاحن انكر",
+          "got": [
+            "prod-pos-232",
+            "prod-pos-299",
+            "prod-pos-146",
+            "prod-pos-734",
+            "prod-pos-1079"
+          ],
+          "expected": [
+            "prod-fb-anker-25w-compact-charger",
+            "prod-fb-anker-zolo-20w-charger",
+            "prod-pos-1229",
+            "prod-fb-anker-zolo-30w-charger",
+            "prod-pos-1043"
+          ]
+        },
+        {
+          "query": "باور بانك joryom",
+          "got": [
+            "prod-pos-147",
+            "prod-pos-231",
+            "prod-pos-944",
+            "prod-pos-401",
+            "prod-pos-889"
+          ],
+          "expected": [
+            "prod-pos-791",
+            "prod-pos-721",
+            "prod-pos-694",
+            "prod-pos-1505",
+            "prod-pos-1696"
+          ]
+        }
+      ]
+    },
+    "4_full_layer1_layer2_hybrid": {
+      "positive_queries": 15,
+      "negative_queries": 1,
+      "hit_rate_at_1": 0.8,
+      "hit_rate_at_5": 1.0,
+      "precision_at_5": 0.4267,
+      "recall_at_5": 0.7289,
+      "mrr": 0.8689,
+      "strict_top1_intent_accuracy": 1.0,
+      "negative_rejection_rate": 1.0,
+      "missed_or_error_cases": []
+    }
+  },
+  "query_traces": [
+    {
+      "query": "عاوز سماعة بلوتوث",
+      "scenario": "Conversational Filler + Earbuds Synonym",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "headsets"
+      ],
+      "total_hits": 224,
+      "top_3": [
+        {
+          "id": "prod-fb-disney-stitch-tws16",
+          "name": "سماعة بلوتوث ديزني ستيتش Stitch TWS-16 بتصميم كرتوني أنيق",
+          "price": 0.0,
+          "score": 1.9252,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-oraimo-freepods-3c",
+          "name": "سماعة أوريمو بلوتوث Oraimo FreePods 3C صوت نقي وباس عميق",
+          "price": 750.0,
+          "score": 1.4534,
+          "signals": [
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-xg-100-anc-tws",
+          "name": "سماعة XG-100 ANC اللاسلكية بلوتوث 5.3",
+          "price": 0.0,
+          "score": 1.605,
+          "signals": [
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 65.73
+    },
+    {
+      "query": "سماعه اورايمو",
+      "scenario": "Egyptian Dialect Typo/Variant for Earbuds + Brand",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "headsets"
+      ],
+      "total_hits": 410,
+      "top_3": [
+        {
+          "id": "prod-fb-oraimo-spacebuds-otw630",
+          "name": "سماعة أورايمو سبيس بودز Oraimo SpaceBuds OTW-630 بعزل 50dB هجين",
+          "price": 2300.0,
+          "score": 1.8057,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-oraimo-freepods-lite-otw330",
+          "name": "سماعة أورايمو فري بودز لايت FreePods Lite (OTW-330) بطارية 40 ساعة",
+          "price": 600.0,
+          "score": 1.8013,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-oraimo-spacebuds-neo-plus",
+          "name": "سماعة أورايمو SpaceBuds Neo+ (OTW-323P) بعزل ANC وتصميم معدني",
+          "price": 950.0,
+          "score": 1.76,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 64.61
+    },
+    {
+      "query": "orimo earbuds",
+      "scenario": "English Brand Typo (MED Spell Correction: orimo -> oraimo)",
+      "did_you_mean": [
+        "orimo->oraimo (MED=1)"
+      ],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "headsets"
+      ],
+      "total_hits": 283,
+      "top_3": [
+        {
+          "id": "prod-oraimo-freepods-3c",
+          "name": "سماعة أوريمو بلوتوث Oraimo FreePods 3C صوت نقي وباس عميق",
+          "price": 750.0,
+          "score": 1.5357,
+          "signals": [
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)",
+            "تصحيح: orimo ← oraimo"
+          ]
+        },
+        {
+          "id": "prod-fb-oraimo-spacebuds-otw630",
+          "name": "سماعة أورايمو سبيس بودز Oraimo SpaceBuds OTW-630 بعزل 50dB هجين",
+          "price": 2300.0,
+          "score": 1.5145,
+          "signals": [
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)",
+            "تصحيح: orimo ← oraimo"
+          ]
+        },
+        {
+          "id": "prod-oraimo-spacebuds-lite",
+          "name": "سماعة أوريمو سبيس بودز لايت Oraimo SpaceBuds Lite OTW-324 باس قوي",
+          "price": 650.0,
+          "score": 1.5042,
+          "signals": [
+            "تصنيف: سماعات هيدسيت وإيربودز",
+            "تشابه دلالي (SVD)",
+            "تصحيح: orimo ← oraimo"
+          ]
+        }
+      ],
+      "latency_ms": 67.61
+    },
+    {
+      "query": "اسكرينة غزالة",
+      "scenario": "Catalog Mixed-Script Recovery (Screen protector غزالة)",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [],
+      "total_hits": 87,
+      "top_3": [
+        {
+          "id": "prod-pos-295",
+          "name": "واقي شاشة غزالة",
+          "price": 60.0,
+          "score": 1.2854,
+          "signals": [
+            "تطابق في العنوان",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-apple-watch-bumper-integrated-glass",
+          "name": "جراب حماية متكامل لساعة آبل مع اسكرينة زجاج مدمجة Apple Watch Bumper Guard",
+          "price": 90.0,
+          "score": 0.5891,
+          "signals": []
+        },
+        {
+          "id": "prod-camera-lens-protector-ia-ois",
+          "name": "واقي عدسات ومنصة الكاميرا كاملة IA-OIS بإطار ألومنيوم وزجاج 9H للأجهزة الحديثة",
+          "price": 120.0,
+          "score": 0.5612,
+          "signals": [
+            "تصنيف: اسكرينات وحماية العدسات",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 62.6
+    },
+    {
+      "query": "جراب android",
+      "scenario": "Catalog Typo Repair (android matching 'ANDRIOD' typo in catalog)",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [],
+      "total_hits": 763,
+      "top_3": [
+        {
+          "id": "prod-pos-781",
+          "name": "جراب هاتف 4K ANDROID",
+          "price": 120.0,
+          "score": 1.6123,
+          "signals": [
+            "تطابق في العنوان",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-1561",
+          "name": "جراب هاتف CARBON ANDROID",
+          "price": 100.0,
+          "score": 1.4937,
+          "signals": [
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-91",
+          "name": "جراب هاتف ANDRIOD",
+          "price": 50.0,
+          "score": 1.4939,
+          "signals": [
+            "تطابق في العنوان",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 65.03
+    },
+    {
+      "query": "عاوز موبايل أبل آيفون 15",
+      "scenario": "Egyptian Dialect (موبايل -> Smartphone/Apple/Nokia)",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [],
+      "total_hits": 207,
+      "top_3": [
+        {
+          "id": "prod-pos-1056",
+          "name": "هاتف ذكي آبل IPHONE 15PRO MAX BOX",
+          "price": 600.0,
+          "score": 1.3845,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: smartphones",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-1798",
+          "name": "هاتف ذكي MI 15C 6-128",
+          "price": 0.0,
+          "score": 1.2629,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: smartphones",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-672",
+          "name": "هاتف ذكي آبل ايفون 7",
+          "price": 0.0,
+          "score": 1.1635,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: smartphones",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 75.63
+    },
+    {
+      "query": "باور بانك 10000",
+      "scenario": "Numeric Spec Constraint (Power Bank 10000mAh)",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "powerbanks"
+      ],
+      "total_hits": 103,
+      "top_3": [
+        {
+          "id": "prod-pos-1376",
+          "name": "باور بانك 10000 wiwu",
+          "price": 800.0,
+          "score": 3.2617,
+          "signals": [
+            "تطابق كود/SKU",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-1530",
+          "name": "باور بانك 10000 ONEMUST",
+          "price": 1000.0,
+          "score": 3.2243,
+          "signals": [
+            "تطابق كود/SKU",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-1741",
+          "name": "باور بانك 10000 M GOLD",
+          "price": 1000.0,
+          "score": 3.2331,
+          "signals": [
+            "تطابق كود/SKU",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 74.2
+    },
+    {
+      "query": "ساعة ذكية أقل من 1000 جنيه",
+      "scenario": "Price Cap Constraint (Smartwatches under 1000)",
+      "did_you_mean": [],
+      "intent_triggers": [
+        "max_price:اقل من 1000 جنيه"
+      ],
+      "predicted_categories": [
+        "smartwatches"
+      ],
+      "total_hits": 112,
+      "top_3": [
+        {
+          "id": "prod-pos-207",
+          "name": "ساعة ذكية 3",
+          "price": 850.0,
+          "score": 2.3069,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-698",
+          "name": "ساعة ذكية (H)H",
+          "price": 375.0,
+          "score": 2.2087,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-pos-540",
+          "name": "ساعة ذكية X8 ULTRA",
+          "price": 700.0,
+          "score": 2.1141,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 62.88
+    },
+    {
+      "query": "أرخص ساعة ذكية",
+      "scenario": "Price Sorting (Cheapest Smartwatch -> price > 0 ascending)",
+      "did_you_mean": [],
+      "intent_triggers": [
+        "sort_cheapest:ارخص"
+      ],
+      "predicted_categories": [
+        "smartwatches"
+      ],
+      "total_hits": 225,
+      "top_3": [
+        {
+          "id": "prod-pos-2025",
+          "name": "ساعة ذكية هاينو تيكو RW78",
+          "price": 250.0,
+          "score": 1.7455,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)",
+            "مرتب للأرخص"
+          ]
+        },
+        {
+          "id": "prod-fb-ultra-2-7straps-metal-bundle",
+          "name": "ساعة Ultra 2 مع 7 استرابات بينها ستراب معدن فاخر",
+          "price": 500.0,
+          "score": 1.3015,
+          "signals": [
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)",
+            "مرتب للأرخص"
+          ]
+        },
+        {
+          "id": "prod-fb-wo-x9-ultra-2",
+          "name": "ساعة W&O X9 Ultra 2 بشاشة AMOLED وذاكرة داخلية للموسيقى والتسجيل الصوتي",
+          "price": 600.0,
+          "score": 1.0663,
+          "signals": [
+            "تصنيف: ساعات ذكية",
+            "تشابه دلالي (SVD)",
+            "مرتب للأرخص"
+          ]
+        }
+      ],
+      "latency_ms": 63.35
+    },
+    {
+      "query": "شاحن سامسونج 25 واط",
+      "scenario": "Fast Charger + Watt Spec",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "chargers"
+      ],
+      "total_hits": 139,
+      "top_3": [
+        {
+          "id": "prod-fb-samsung-25w-original-kanawat",
+          "name": "رأس شاحن سامسونج الأصلي Samsung 25W Super Fast بضمان قنوات",
+          "price": 650.0,
+          "score": 1.7644,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-hunter-pd-25w",
+          "name": "رأس شاحن هنتر 25 واط تايب سي سريع Hunter 25W PD Adapter",
+          "price": 320.0,
+          "score": 1.6922,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-onmust-om-a20-43w-charger",
+          "name": "شاحن ONMUST OM-A20 بقوة 43 واط بمنفذين USB-C + USB-A",
+          "price": 600.0,
+          "score": 1.4441,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 76.01
+    },
+    {
+      "query": "عروض كفرات",
+      "scenario": "Category + Offers Intent",
+      "did_you_mean": [],
+      "intent_triggers": [
+        "offer_intent:عروض"
+      ],
+      "predicted_categories": [],
+      "total_hits": 339,
+      "top_3": [
+        {
+          "id": "prod-case-joe-store-iphone-17-pro-max-52",
+          "name": "جراب كفر سانتا باربارا بولو جلد مقلم كلاسيك (بينك/بني) - iPhone 16 Pro Max",
+          "price": 150.0,
+          "score": 0.6271,
+          "signals": [
+            "تشابه دلالي (SVD)",
+            "عرض خاص (54% خصم)"
+          ]
+        },
+        {
+          "id": "prod-case-apple-silicone-desert-ip17promax",
+          "name": "جراب كفر سيليكون أبل ماج سيف الأصلي - آيفون 17 برو ماكس (تيتانيوم صحراوي)",
+          "price": 200.0,
+          "score": 0.6744,
+          "signals": [
+            "تصنيف: كفرات وجرابات",
+            "تشابه دلالي (SVD)",
+            "عرض خاص (33% خصم)"
+          ]
+        },
+        {
+          "id": "prod-case-iphone-magsafe-clear-camera-control",
+          "name": "جراب شفاف ماج سيف مع فتحة زر الكاميرا الجديد Camera Control لهواتف آيفون",
+          "price": 120.0,
+          "score": 0.6236,
+          "signals": [
+            "تصنيف: كفرات وجرابات",
+            "تشابه دلالي (SVD)",
+            "عرض خاص (33% خصم)"
+          ]
+        }
+      ],
+      "latency_ms": 59.39
+    },
+    {
+      "query": "عروض",
+      "scenario": "Generic Offers Intent",
+      "did_you_mean": [],
+      "intent_triggers": [
+        "offer_intent:عروض"
+      ],
+      "predicted_categories": [],
+      "total_hits": 386,
+      "top_3": [
+        {
+          "id": "prod-case-joe-store-iphone-17-pro-max-52",
+          "name": "جراب كفر سانتا باربارا بولو جلد مقلم كلاسيك (بينك/بني) - iPhone 16 Pro Max",
+          "price": 150.0,
+          "score": 1.0,
+          "signals": [
+            "عرض خاص (54% خصم)"
+          ]
+        },
+        {
+          "id": "prod-camera-lens-protector-ia-ois",
+          "name": "واقي عدسات ومنصة الكاميرا كاملة IA-OIS بإطار ألومنيوم وزجاج 9H للأجهزة الحديثة",
+          "price": 120.0,
+          "score": 1.0,
+          "signals": [
+            "عرض خاص (33% خصم)"
+          ]
+        },
+        {
+          "id": "prod-case-iphone-magsafe-clear-camera-control",
+          "name": "جراب شفاف ماج سيف مع فتحة زر الكاميرا الجديد Camera Control لهواتف آيفون",
+          "price": 120.0,
+          "score": 1.0,
+          "signals": [
+            "عرض خاص (33% خصم)"
+          ]
+        }
+      ],
+      "latency_ms": 1.15
+    },
+    {
+      "query": "شاحن انكر",
+      "scenario": "Arabic-Indic Digits + Brand Name",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "chargers"
+      ],
+      "total_hits": 279,
+      "top_3": [
+        {
+          "id": "prod-fb-anker-25w-compact-charger",
+          "name": "شاحن أنكر Anker 25W Compact فائق الصغر (بضمان اتصال)",
+          "price": 1000.0,
+          "score": 1.6578,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-anker-zolo-30w-charger",
+          "name": "شاحن أنكر زولو Anker Zolo 30W PD 3.0 بدرجة حرارة منخفضة",
+          "price": 950.0,
+          "score": 1.5649,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-anker-zolo-20w-charger",
+          "name": "شاحن أنكر زولو Anker Zolo 20W PD 3.0 Mini للآيفون",
+          "price": 0.0,
+          "score": 1.6443,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: شواحن جدارية وسريعة",
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 64.27
+    },
+    {
+      "query": "باور بانك joryom",
+      "scenario": "Typo in Brand Name (joryom -> joyroom)",
+      "did_you_mean": [
+        "joryom->joyroom (MED=3)"
+      ],
+      "intent_triggers": [],
+      "predicted_categories": [
+        "powerbanks"
+      ],
+      "total_hits": 140,
+      "top_3": [
+        {
+          "id": "prod-pos-791",
+          "name": "باور بانك جوي روم 10000",
+          "price": 1000.0,
+          "score": 2.1648,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)",
+            "تصحيح: joryom ← joyroom"
+          ]
+        },
+        {
+          "id": "prod-pos-694",
+          "name": "باور بانك جوي روم",
+          "price": 80.0,
+          "score": 2.2378,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)",
+            "تصحيح: joryom ← joyroom"
+          ]
+        },
+        {
+          "id": "prod-pos-721",
+          "name": "باور بانك جوي روم 20000",
+          "price": 1500.0,
+          "score": 2.1356,
+          "signals": [
+            "تطابق في العنوان",
+            "تصنيف: باور بانك",
+            "تشابه دلالي (SVD)",
+            "تصحيح: joryom ← joyroom"
+          ]
+        }
+      ],
+      "latency_ms": 71.57
+    },
+    {
+      "query": "طابعة حرارية بلوتوث",
+      "scenario": "Arabic Consumer Product (Thermal Printer / طابعة)",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [],
+      "total_hits": 11,
+      "top_3": [
+        {
+          "id": "prod-fb-mini-thermal-printer",
+          "name": "طابعة حرارية محمولة Mini Printer بلوتوث بدون حبر للصور والملاحظات",
+          "price": 650.0,
+          "score": 1.4924,
+          "signals": [
+            "تطابق في العنوان",
+            "تشابه دلالي (SVD)",
+            "تطابق في المواصفات/الوصف"
+          ]
+        },
+        {
+          "id": "prod-pos-1677",
+          "name": "طابعة صغيرة MINI PRINTER",
+          "price": 0.0,
+          "score": 0.9628,
+          "signals": [
+            "تشابه دلالي (SVD)"
+          ]
+        },
+        {
+          "id": "prod-fb-disney-stitch-tws16",
+          "name": "سماعة بلوتوث ديزني ستيتش Stitch TWS-16 بتصميم كرتوني أنيق",
+          "price": 0.0,
+          "score": 0.5408,
+          "signals": [
+            "تشابه دلالي (SVD)"
+          ]
+        }
+      ],
+      "latency_ms": 69.19
+    },
+    {
+      "query": "غسالة ملابس اتوماتيك",
+      "scenario": "Out-of-Domain Negative Rejection",
+      "did_you_mean": [],
+      "intent_triggers": [],
+      "predicted_categories": [],
+      "total_hits": 0,
+      "top_3": [],
+      "latency_ms": 74.77
+    }
+  ]
+}

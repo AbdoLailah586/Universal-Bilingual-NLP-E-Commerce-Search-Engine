@@ -1,0 +1,86 @@
+[
+  {
+    "scenario": "Conversational Filler + Earbuds Synonym",
+    "query": "عاوز سماعة بلوتوث",
+    "expected_any": ["prod-fb-disney-stitch-tws16", "prod-fb-xg-100-anc-tws", "prod-fb-celebrat-w61-tws", "prod-oraimo-freepods-3c", "prod-fb-joyroom-jr-t03s-plus", "prod-fb-oraimo-spacebuds-otw630"]
+  },
+  {
+    "scenario": "Egyptian Dialect Typo/Variant for Earbuds + Brand",
+    "query": "سماعه اورايمو",
+    "expected_any": ["prod-fb-oraimo-spacebuds-otw630", "prod-oraimo-spacebuds-z"]
+  },
+  {
+    "scenario": "English Brand Typo (MED Spell Correction: orimo -> oraimo)",
+    "query": "orimo earbuds",
+    "expected_any": ["prod-fb-oraimo-spacebuds-otw630", "prod-oraimo-spacebuds-z"]
+  },
+  {
+    "scenario": "Catalog Mixed-Script Recovery (Screen protector غزالة)",
+    "query": "اسكرينة غزالة",
+    "expected_top1": ["prod-pos-295"]
+  },
+  {
+    "scenario": "Catalog Typo Repair (android matching 'ANDRIOD' typo in catalog)",
+    "query": "جراب android",
+    "expected_any": ["prod-pos-91", "prod-pos-506", "prod-pos-1268"]
+  },
+  {
+    "scenario": "Egyptian Dialect (موبايل -> Smartphone/Apple/Nokia)",
+    "query": "عاوز موبايل أبل آيفون 15",
+    "expected_any": ["prod-pos-1056"]
+  },
+  {
+    "scenario": "Numeric Spec Constraint (Power Bank 10000mAh)",
+    "query": "باور بانك 10000",
+    "expected_any": ["prod-lito-wireless-powerbank-10k", "prod-pos-955", "prod-pos-1853", "prod-pos-743", "prod-pos-1608"]
+  },
+  {
+    "scenario": "Price Cap Constraint (Smartwatches under 1000)",
+    "query": "ساعة ذكية أقل من 1000 جنيه",
+    "expected_any": ["prod-pos-207", "prod-pos-698", "prod-pos-540", "prod-pos-447", "prod-pos-2025", "prod-pos-1292", "prod-pos-685", "prod-fb-wo-x9-ultra-2"],
+    "expected_intent": {"max_price": 1000.0}
+  },
+  {
+    "scenario": "Price Sorting (Cheapest Smartwatch -> price > 0 ascending)",
+    "query": "أرخص ساعة ذكية",
+    "expected_top1": ["prod-pos-1292", "prod-pos-2025"],
+    "expected_intent": {"sort_by": "price_asc"}
+  },
+  {
+    "scenario": "Fast Charger + Watt Spec",
+    "query": "شاحن سامسونج 25 واط",
+    "expected_top1": ["prod-fb-samsung-25w-original-kanawat"]
+  },
+  {
+    "scenario": "Category + Offers Intent",
+    "query": "عروض كفرات",
+    "expected_any": ["prod-case-joe-store-iphone-17-pro-max-52", "prod-case-apple-silicone-desert-ip17promax", "prod-case-iphone-magsafe-clear-camera-control", "prod-case-3d-embossed-bows", "prod-case-wavy-cute-collection", "prod-case-santa-barbara-polo-leather"],
+    "expected_intent": {"want_offers": true, "sort_by": "discount_desc"}
+  },
+  {
+    "scenario": "Generic Offers Intent",
+    "query": "عروض",
+    "expected_any": ["prod-case-joe-store-iphone-17-pro-max-52", "prod-camera-lens-protector-ia-ois", "prod-case-iphone-magsafe-clear-camera-control", "prod-tasbih-iqibla-zikr-case", "prod-case-3d-embossed-bows", "prod-telzeal-s11-ultra3-robot"],
+    "expected_intent": {"want_offers": true, "sort_by": "discount_desc"}
+  },
+  {
+    "scenario": "Arabic-Indic Digits + Brand Name",
+    "query": "شاحن انكر",
+    "expected_any": ["prod-fb-anker-25w-compact-charger", "prod-fb-anker-zolo-20w-charger", "prod-fb-anker-zolo-30w-charger", "prod-pos-1043", "prod-pos-1229"]
+  },
+  {
+    "scenario": "Typo in Brand Name (joryom -> joyroom)",
+    "query": "باور بانك joryom",
+    "expected_any": ["prod-pos-694", "prod-pos-791", "prod-pos-721", "prod-pos-1696", "prod-pos-1505"]
+  },
+  {
+    "scenario": "Arabic Consumer Product (Thermal Printer / طابعة)",
+    "query": "طابعة حرارية بلوتوث",
+    "expected_top1": ["prod-fb-mini-thermal-printer"]
+  },
+  {
+    "scenario": "Out-of-Domain Negative Rejection",
+    "query": "غسالة ملابس اتوماتيك",
+    "expect_empty": true
+  }
+]

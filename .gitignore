@@ -1,0 +1,16 @@
+# Python / venv / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend deps (prebuilt joe-store-local/dist is tracked for 1-click launch)
+joe-store-local/node_modules/
+
+# Secrets & OS files
+.env
+.env.*
+Thumbs.db
+.DS_Store
